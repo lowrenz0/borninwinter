@@ -2,7 +2,7 @@
    Network first, so an online visit always gets the latest page; the cache is only the offline
    fallback. On the published site the cached page is the encrypted one, so the cache holds no
    readable app. Spotify and its album art (other hosts) are never touched. */
-const VERSION = '9f0d20dc2286';                       // tools/build.mjs stamps a hash of the build here
+const VERSION = 'a0fa9c7dc703';                       // tools/build.mjs stamps a hash of the build here
 // one cache per install location, so a test copy elsewhere on the same site can't clear this one
 const PREFIX = `gojiragram:${new URL(self.registration.scope).pathname}:`;
 const CACHE = PREFIX + VERSION;
